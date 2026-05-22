@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+    <link rel="stylesheet" href="../src/output.css" />
+    <link rel="stylesheet" href="" />
+    <link
+      rel="stylesheet"
+      href="../fontawesome-free-5.15.4-web/css/all.min.css"
+    />
+  </head>
+  <body class="text-white bg-black font-Spartan">
+    <!-- Header -->
+    <header
+      class="sticky top-0 left-0 z-50 w-full bg-black text-white shadow-md"
+    >
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between h-[60px] px-4 lg:px-8"
+      >
+        <!-- Logo -->
+        <a href="index.html">
+          <img src="../public/assets/icon/icon.png" alt="Logo" class="h-10" />
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex items-center gap-3 space-x-6 text-sm">
+          <a
+            href="index.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >Home</a
+          >
+          <a
+            href="blog.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >Blog</a
+          >
+          <a
+            href="about.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >About</a
+          >
+          <a
+            href="contact.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >Contact</a
+          >
+        </nav>
+
+        <!-- Sign Up Button -->
+        <div class="hidden lg:block">
+          <a
+            href="login.html"
+            class="bg-black text-white border px-4 py-2 font-semibold transition"
+            >Sign Up</a
+          >
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="lg:hidden flex items-center gap-4">
+          <a href="contact.html"><i class="fas fa-shopping-bag"></i></a>
+          <button id="mobile-menu-toggle" class="text-2xl focus:outline-none">
+            <i class="fas fa-bars h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="lg:hidden hidden flex-col h-[15vh] justify-center items-center bg-gray-900 px-6 py-4 space-y-4 space-x-4 font-semibold text-sm"
+      >
+        <a href="index.html" class="hover:text-yellow-400">Home</a>
+        <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+        <a href="about.html" class="hover:text-yellow-400">About</a>
+        <a href="contact.html" class="hover:text-yellow-400">Contact</a>
+        <a
+          href="login.html"
+          class="bg-yellow-400 text-black px-3 py-2 rounded-md text-center hover:bg-yellow-500 transition"
+          >Sign Up</a
+        >
+      </div>
+    </header>
+
+    <!-- JS for toggling mobile menu -->
+    <script defer>
+      const menuBtn = document.getElementById("mobile-menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+
+    <!-- header ended -->
+    <!-- Banner Section -->
+    <section
+      class="about-banner flex justify-center items-center h-[30vh] bg-[url(../public/assets/sliderimg4.jpg)] bg-cover"
+    >
+      <div class="flex justify-center items-center flex-col">
+        <h1 class="font-bold text-2xl">Let's Know Us</h1>
+        <p class="text-center font-bold">
+          Meet our team and design dream project
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section
+      class="know-us w-[90%] my-[20px] mx-auto grid gap-2.5 grid-cols-1 md:grid-cols-2"
+    >
+      <div class="about-image w-full">
+        <img
+          class="w-full h-[50vh] object-cover"
+          src="../public/assets/book-a-table.jpg"
+          alt="About Image"
+        />
+      </div>
+      <div class="about-text">
+        <h6 class="text-xl font-bold mb-4">Who We Are?</h6>
+        We are a passionate team of designers, developers, and creators
+        dedicated to building beautiful and functional websites that make an
+        impact. Our mission is to turn ideas into digital experiences that
+        inspire and connect.
+        <br /><br />
+        With years of experience in web development and UI/UX design, we focus
+        on creating clean code, responsive layouts, and user-friendly
+        interfaces. Whether it’s a personal blog, a business site, or a
+        full-scale platform—we bring your vision to life with creativity and
+        precision.
+      </div>
+    </section>
+
+    <!-- Meet Our Team -->
+    <h1 class="text-center mb-8 uppercase text-2xl font-bold">Meet our team</h1>
+    <div
+      class="relative team w-[90%] flex justify-center flex-col lg:flex-row my-[40px] mx-auto"
+    >
+      <div class="flex justify-center mr-2 gap-6">
+        <div class="w-[260px] border overflow-hidden relative bg-gray-700">
+          <img
+            class="w-full h-[320px]"
+            src="../public/assets/people/InShot_۲۰۲۴۱۲۱۴_۱۵۵۲۵۹۴۳۳.jpg"
+            alt=""
+          />
+          <div
+            class="p-4 absolute bottom-0 left-0 w-full bg-black bg-opacity-80 transition-all duration-500 ease-in-out"
+          >
+            <h3 class="text-lg font-semibold">Mohammad</h3>
+            <h6 class="text-sm text-gray-300">Back end Developer</h6>
+            <div class="flex justify-start space-x-4 mt-2">
+              <i class="fab fa-facebook hover:text-blue-500"></i>
+              <i class="fab fa-github hover:text-white"></i>
+              <i class="fab fa-instagram hover:text-pink-500"></i>
+              <i class="fab fa-google-plus hover:text-red-500"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- footer started -->
+    <footer class="w-full border-t bg-black shadow-2xl text-slate-200 py-10">
+      <div
+        class="flex flex-col md:flex-row justify-evenly items-center gap-6 px-4 text-center"
+      >
+        <!-- Email Section -->
+        <div class="border border-slate-300 p-5 w-60">
+          <i class="fas fa-envelope text-3xl mb-3 text-sky-400"></i>
+          <h2 class="text-xl font-bold mb-3">Email Addresses</h2>
+          <div class="space-y-1">
+            <a href="mailto:fahima@gmail.com" class="block hover:underline"
+              >fahima@gmail.com</a
+            >
+            <a href="mailto:kubra@gmail.com" class="block hover:underline"
+              >kubra@gmail.com</a
+            >
+          </div>
+        </div>
+
+        <!-- Other Contacts -->
+        <div class="border border-slate-300 p-5 w-60">
+          <i class="fas fa-user text-3xl mb-3 text-green-400"></i>
+          <h2 class="text-xl font-bold mb-3">Team Emails</h2>
+          <div class="space-y-1">
+            <a href="mailto:ali@gmail.com" class="block hover:underline"
+              >ali@gmail.com</a
+            >
+            <a href="mailto:ahmad@gmail.com" class="block hover:underline"
+              >ahmad@gmail.com</a
+            >
+          </div>
+        </div>
+
+        <!-- Phone Section -->
+        <div class="border border-slate-300 p-5 w-60">
+          <i class="fas fa-phone text-3xl mb-3 text-rose-400"></i>
+          <h2 class="text-xl font-bold mb-3">Contact Info</h2>
+          <div class="mt-3 space-y-1 text-sm text-gray-300">
+            <p>+93 798 458 945</p>
+            <p>+93 787 329 928</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div
+        class="mt-10 border-t pt-5 px-6 flex flex-col md:flex-row justify-between items-center text-sm"
+      >
+        <p>© 2025 All rights reserved</p>
+        <div class="flex gap-4 mt-3 md:mt-0">
+          <a
+            href="#"
+            title="facebook"
+            class="w-9 h-9 flex items-center justify-center rounded-full transition"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a
+            href="#"
+            title="instagram"
+            class="w-9 h-9 flex items-center justify-center rounded-full transition"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="#"
+            title="google-plus"
+            class="w-9 h-9 flex items-center justify-center rounded-full transition"
+          >
+            <i class="fab fa-google-plus-g"></i>
+          </a>
+          <a
+            href="#"
+            title="twitter"
+            class="w-9 h-9 flex items-center justify-center bg-black rounded-full transition"
+          >
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

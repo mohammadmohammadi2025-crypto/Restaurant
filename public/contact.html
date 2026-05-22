@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <script src="app.js" defer></script>
+    <link rel="stylesheet" href="../src/output.css" />
+    <link
+      rel="stylesheet"
+      href="../fontawesome-free-5.15.4-web/css/all.min.css"
+    />
+  </head>
+  <body class="text-white bg-black font-Spartan">
+    <!-- header start -->
+    <header
+      class="sticky top-0 left-0 z-50 w-full bg-black text-white shadow-md"
+    >
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between h-[60px] px-4 lg:px-8"
+      >
+        <!-- Logo -->
+        <a href="index.html">
+          <img src="../public/assets/icon/icon.png" alt="Logo" class="h-10" />
+        </a>
+
+        <!-- Desktop Menu -->
+        <nav class="hidden lg:flex items-center gap-3 space-x-6 text-sm">
+          <a
+            href="index.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >Home</a
+          >
+          <a
+            href="blog.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >Blog</a
+          >
+          <a
+            href="about.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >About</a
+          >
+          <a
+            href="contact.html"
+            class="hover:text-yellow-400 relative after:content-[''] after:block after:w-0 after:h-[2px] after:bg-yellow-400 hover:after:w-full after:transition-all after:duration-300"
+            >Contact</a
+          >
+        </nav>
+
+        <!-- Sign Up Button -->
+        <div class="hidden lg:block">
+          <a
+            href="login.html"
+            class="bg-black text-white border px-4 py-2 font-semibold transition"
+            >Sign Up</a
+          >
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <div class="lg:hidden flex items-center gap-4">
+          <a href="contact.html"><i class="fas fa-shopping-bag"></i></a>
+          <button id="mobile-menu-toggle" class="text-2xl focus:outline-none">
+            <i class="fas fa-bars h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="lg:hidden hidden flex-col h-[15vh] justify-center items-center bg-gray-900 px-6 py-4 space-y-4 space-x-4 font-semibold text-sm"
+      >
+        <a href="index.html" class="hover:text-yellow-400">Home</a>
+        <a href="blog.html" class="hover:text-yellow-400">Blog</a>
+        <a href="about.html" class="hover:text-yellow-400">About</a>
+        <a href="contact.html" class="hover:text-yellow-400">Contact</a>
+        <a
+          href="login.html"
+          class="bg-yellow-400 text-black px-3 py-2 rounded-md text-center hover:bg-yellow-500 transition"
+          >Sign Up</a
+        >
+      </div>
+    </header>
+
+    <!-- JS for toggling mobile menu -->
+    <script defer>
+      const menuBtn = document.getElementById("mobile-menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+    <!-- header ended -->
+
+    <div class="mt-10 relative">
+      <!-- Chat Icon -->
+      <i
+        class="fab fa-facebook-messenger absolute right-6 top-24 p-2 text-black bg-white rounded-full h-10 w-10 leading-10 text-center text-xl cursor-pointer z-10"
+        id="chatbox"
+        aria-label="Open Live Chat"
+      ></i>
+
+      <!-- Live Chat Box -->
+      <div
+        id="live-chat"
+        class="hidden absolute right-[70px] h-[30vh] top-24 lg:h-[50vh] w-[50%] lg:w-[20%] md:w-[20%] p-4 flex-col justify-between bg-black border border-gray-400 z-40"
+      >
+        <div>
+          <p class="text-base font-medium">How can we help you?</p>
+        </div>
+        <div class="mt-2 relative">
+          <input
+            class="w-full h-10 pl-3 pr-10 bg-black border focus:border-0 focus:outline-none focus:ring focus:ring-yellow-400"
+            type="text"
+            placeholder="Enter your message"
+          />
+          <button class="absolute right-2 top-1/2 -translate-y-1/2">
+            <i
+              class="fas fa-arrow-alt-circle-right text-xl text-white bg-black rounded-md p-1"
+            ></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Contact Form & Team -->
+      <section
+        class="contact-us w-full my-5 mx-auto grid grid-cols-1 md:grid-cols-3 border-t border-gray-400 p-5 gap-5 bg-black"
+      >
+        <!-- Contact Form -->
+        <div class="contact-form col-span-1">
+          <form id="hide">
+            <input
+              class="w-full border border-gray-400 h-10 rounded-md my-3 px-3 focus:outline-none focus:border-yellow-500"
+              type="text"
+              placeholder="Enter your full name"
+            />
+            <input
+              class="w-full border border-gray-400 h-10 rounded-md my-3 px-3 focus:outline-none focus:border-yellow-500"
+              type="email"
+              placeholder="Enter your email address"
+            />
+            <textarea
+              class="w-full border border-gray-400 h-40 rounded-md my-3 p-3 focus:outline-none focus:border-yellow-500"
+              placeholder="Enter your comment"
+            ></textarea>
+            <button
+              type="submit"
+              class="bg-green-700 hover:bg-green-800 text-white py-2 px-4 rounded-md"
+            >
+              Submit
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Team Members -->
+        <div class="col-span-2 flex flex-wrap justify-around items-start gap-6">
+          <!-- Member 1 -->
+          <div class="flex flex-col items-center text-center">
+            <img
+              src="img/people/1.png"
+              alt="Ali"
+              class="w-24 h-24 rounded-full"
+            />
+            <h4 class="text-white font-semibold text-lg mt-2">Ali</h4>
+            <p class="text-sm text-gray-300">Sales Manager</p>
+            <p class="mt-1 text-sm">
+              <i class="fab fa-whatsapp text-green-400 mr-2"></i> +93 799364593
+            </p>
+          </div>
+
+          <!-- Member 2 -->
+          <div class="flex flex-col items-center text-center">
+            <img
+              src="img/people/2.png"
+              alt="Hadi"
+              class="w-24 h-24 rounded-full"
+            />
+            <h4 class="text-white font-semibold text-lg mt-2">Hadi</h4>
+            <p class="text-sm text-gray-300">Sales Man</p>
+            <p class="mt-1 text-sm">
+              <i class="fab fa-whatsapp text-green-400 mr-2"></i> +93 799364593
+            </p>
+          </div>
+
+          <!-- Member 3 -->
+          <div class="flex flex-col items-center text-center">
+            <img
+              src="img/people/3.png"
+              alt="Anisa"
+              class="w-24 h-24 rounded-full"
+            />
+            <h4 class="text-white font-semibold text-lg mt-2">Anisa</h4>
+            <p class="text-sm text-gray-300">Dean</p>
+            <p class="mt-1 text-sm">
+              <i class="fab fa-whatsapp text-green-400 mr-2"></i> +93 799364593
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- start newsletter -->
+    <footer class="w-full bg-black border-t text-slate-200 py-10">
+      <div
+        class="flex flex-col md:flex-row justify-evenly items-center gap-6 px-4 text-center"
+      >
+        <!-- Email Section -->
+        <div class="border border-slate-300 p-5 w-60">
+          <i class="fas fa-envelope text-3xl mb-3 text-sky-400"></i>
+          <h2 class="text-xl font-bold mb-3">Email Addresses</h2>
+          <div class="space-y-1">
+            <a href="mailto:fahima@gmail.com" class="block hover:underline"
+              >fahima@gmail.com</a
+            >
+            <a href="mailto:kubra@gmail.com" class="block hover:underline"
+              >kubra@gmail.com</a
+            >
+          </div>
+        </div>
+
+        <!-- Other Contacts -->
+        <div class="border border-slate-300 p-5 w-60">
+          <i class="fas fa-user text-3xl mb-3 text-green-400"></i>
+          <h2 class="text-xl font-bold mb-3">Team Emails</h2>
+          <div class="space-y-1">
+            <a href="mailto:ali@gmail.com" class="block hover:underline"
+              >ali@gmail.com</a
+            >
+            <a href="mailto:ahmad@gmail.com" class="block hover:underline"
+              >ahmad@gmail.com</a
+            >
+          </div>
+        </div>
+
+        <!-- Phone Section -->
+        <div class="border border-slate-300 p-5 w-60">
+          <i class="fas fa-phone text-3xl mb-3 text-rose-400"></i>
+          <h2 class="text-xl font-bold mb-3">Contact Info</h2>
+          <div class="mt-3 space-y-1 text-sm text-gray-300">
+            <p>+93 798 458 9</p>
+            <p>+93 787 329 9</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div
+        class="mt-10 border-t pt-5 px-6 flex flex-col md:flex-row justify-between items-center text-sm"
+      >
+        <p>© 2025 All rights reserved</p>
+        <div class="flex gap-4 mt-3 md:mt-0">
+          <a
+            href="#"
+            title="facebook"
+            class="w-9 h-9 flex items-center justify-center rounded-full transition"
+          >
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a
+            href="#"
+            title="instagram"
+            class="w-9 h-9 flex items-center justify-center rounded-full transition"
+          >
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a
+            href="#"
+            title="google-plus"
+            class="w-9 h-9 flex items-center justify-center rounded-full transition"
+          >
+            <i class="fab fa-google-plus-g"></i>
+          </a>
+          <a
+            href="#"
+            title="twitter"
+            class="w-9 h-9 flex items-center justify-center bg-black rounded-full transition"
+          >
+            <i class="fab fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const livechat = document.getElementById("live-chat");
+      const chatbox = document.getElementById("chatbox");
+      const hide = document.getElementById("hide");
+      if (chatbox) {
+        chatbox.addEventListener("click", () => {
+          livechat.classList.add("live-chat");
+          livechat.classList.toggle("hidden");
+        });
+      }
+    </script>
+  </body>
+</html>
